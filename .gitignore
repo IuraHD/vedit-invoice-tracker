@@ -1,0 +1,17 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.verification/
+frontend/node_modules/
+frontend/dist/
+backend/data/
+*.csv
+*.pdf
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+*.sqlite3-journal
+.env
+.env.*
